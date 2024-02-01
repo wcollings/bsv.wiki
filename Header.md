@@ -41,7 +41,7 @@ So, examples are as follows:
 
 A full header may look like:
 
-`00 42 53 56 01 05 80 01`
+`00 42 53 56 01 05 81`
 
 Which translates to
  - 5 columns
