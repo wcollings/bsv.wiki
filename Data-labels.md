@@ -1,3 +1,3 @@
-If requested in the header, the data labels are their own chunk. This section starts with a SOT character, `0x02`, then the name of each column is encoded in ASCII, with a US (Unit Separator) character `0x1F` dividing each string. Finally, the last string is terminated with an EOT (`0x03`) character, and this section is done. 
+If requested in the header, the data labels are their own chunk. This section starts with a SOT character, `0x02`, then the name of each column is encoded in ASCII, with a US (Unit Separator) character `0x1F` dividing each string. Finally, the last string is terminated with a Group Separator (`0x01D`) character, and this section is done. 
 
 If the number of columns specified in the header is different from the number of headers provided here, this file is considered invalid
